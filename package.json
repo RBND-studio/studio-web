@@ -10,20 +10,20 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "next": "16.4.1",
-    "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "next": "16.4.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
-    "@pandacss/dev": "^2.2.0",
-    "@pandacss/preset-base": "2.2.0",
-    "@pandacss/preset-panda": "2.2.0",
+    "@pandacss/dev": "^2.4.0",
+    "@pandacss/preset-base": "2.4.0",
+    "@pandacss/preset-panda": "2.4.0",
     "@types/node": "^26.6.5",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
     "babel-plugin-react-compiler": "^1.0.0",
-    "eslint": "^10.12.0",
+    "eslint": "^10.13.0",
     "eslint-config-next": "16.4.1",
     "typescript": "7.0.2"
   },
