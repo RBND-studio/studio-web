@@ -10,25 +10,25 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "next": "16.4.3",
+    "next": "16.5.2",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
-    "@pandacss/dev": "^2.4.0",
-    "@pandacss/preset-base": "2.4.0",
-    "@pandacss/preset-panda": "2.4.0",
-    "@types/node": "^26.6.5",
-    "@types/react": "19.3.0",
+    "@pandacss/dev": "^2.7.0",
+    "@pandacss/preset-base": "2.7.0",
+    "@pandacss/preset-panda": "2.7.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "babel-plugin-react-compiler": "^1.0.0",
-    "eslint": "^10.13.0",
-    "eslint-config-next": "16.4.1",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "16.5.2",
     "typescript": "7.0.2"
   },
-  "packageManager": "pnpm@12.11.2",
   "engines": {
     "node": "^24"
-  }
+  },
+  "packageManager": "pnpm@12.29.0+sha512.deae9ae2928a517c74b622f46829a861265c024d8a26f0900d551a894f026951b8c3a8bfa09cccda152d354adae29fdea33667f67ad6b19c079450a5239a2871"
 }
